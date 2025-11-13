@@ -1,0 +1,1 @@
+final double appPadding  = 16.0;
